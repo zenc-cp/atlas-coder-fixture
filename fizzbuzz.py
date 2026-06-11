@@ -10,6 +10,11 @@ def fizzbuzz(n: int) -> str:
 
     Acceptance: pytest -q exits 0 against tests/test_fizzbuzz.py.
     """
-    if n % 3 == 0:
+    if n % 3 == 0 and n % 5 != 0:
         return "Fizz"
-    return str(n)
+    elif n % 5 == 0 and n % 3 != 0:
+        return "Buzz"
+    elif n % 3 == 0 and n % 5 == 0:
+        return "FizzBuzz"
+        return "Fizz"
+    return str(n)  # This will handle numbers not divisible by 3 or 5
