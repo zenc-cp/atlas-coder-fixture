@@ -1,0 +1,20 @@
+diff a/fizzbuzz.py b/fizzbuzz.py	(rejected hunks)
+@@ -0,0 +1,18 @@
++def fizzbuzz(n):
++    """
++    Return FizzBuzz value for integer n.
++    - Multiples of 3 => "Fizz"
++    - Multiples of 5 => "Buzz"
++    - Multiples of both 3 and 5 => "FizzBuzz"
++    - Otherwise return n as a string
++    """
++    if n % 15 == 0:
++        return "FizzBuzz"
++    if n % 3 == 0:
++        return "Fizz"
++    if n % 5 == 0:
++        return "Buzz"
++    return str(n)
++
++
++__all__ = ["fizzbuzz"]
