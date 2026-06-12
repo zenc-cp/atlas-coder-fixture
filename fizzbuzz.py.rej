@@ -1,0 +1,17 @@
+diff a/fizzbuzz.py b/fizzbuzz.py	(rejected hunks)
+@@ -0,0 +1,15 @@
++def fizzbuzz(n: int) -> str:
++    if n % 15 == 0:
++        return "fizzbuzz"
++    if n % 3 == 0:
++        return "fizz"
++    if n % 5 == 0:
++        return "buzz"
++    return str(n)
++
++
++def fizzbuzz_sequence(limit: int):
++    return [fizzbuzz(i) for i in range(1, limit + 1)]
++
++
++__all__ = ["fizzbuzz", "fizzbuzz_sequence"]
