@@ -41,6 +41,7 @@ Each variant runs N=10 times; success rate joined on `agent_results.success` aft
 - Code requiring external libraries
 - Anything beyond a single 5-line function edit
 
+W2 DispatchSeam smoke test.
 ## See also
 
 - zenc-cp/zenbrain Issue #18 — measurement infra parent
