@@ -10,6 +10,10 @@ def fizzbuzz(n: int) -> str:
 
     Acceptance: pytest -q exits 0 against tests/test_fizzbuzz.py.
     """
-    if n % 3 == 0:
+    if n % 15 == 0:
+        return "FizzBuzz"
+    elif n % 5 == 0:
+        return "Buzz"
+    elif n % 3 == 0:
         return "Fizz"
     return str(n)
